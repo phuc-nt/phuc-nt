@@ -28,6 +28,10 @@ The rest of the time I build products myself, with AI agents as my team. What be
 
 [Open Explained](https://explained.phucnt.org/) (popular science, also on [YouTube](https://www.youtube.com/@open.explained), [TikTok](https://www.tiktok.com/@open.explained), [Instagram](https://www.instagram.com/open.explained/), [Facebook](https://www.facebook.com/open.explained)) · [Phông chữ](https://fonts.phucnt.org/) (Vietnamese typefaces) · [Open Math](https://apps.apple.com/vn/app/open-math-to%C3%A1n-t%C6%B0-duy/id6829149304) (math for children) · [Open Book](https://apps.apple.com/vn/app/open-book-h%E1%BB%8Dc-ti%E1%BA%BFng-anh/id6825275260) (English from the classics) · [Open Sketch](https://apps.apple.com/us/app/open-sketch-draw-color/id6839985381) (drawing on iPad)
 
+<p>
+  <a href="https://github.com/phuc-nt/my-translator"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/translator-dark.svg" /><img src="./assets/translator.svg" width="100%" alt="my-translator, open-source real-time speech translation for macOS and Windows" /></picture></a>
+</p>
+
 **Open source:** [my-translator](https://github.com/phuc-nt/my-translator), real-time speech translation for macOS and Windows <a href="https://github.com/phuc-nt/my-translator"><img src="https://img.shields.io/github/stars/phuc-nt/my-translator?style=flat-square&color=E5536A&labelColor=17150F" alt="Stars" align="center" /></a>
 
 <h3 id="systems"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/h-systems-dark.svg" /><img src="./assets/h-systems.svg" width="100%" alt="03 Systems" /></picture></h3>
